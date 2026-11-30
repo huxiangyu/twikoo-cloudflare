@@ -11,10 +11,10 @@ database_id = "32df56cc-129c-4a2a-89a1-dc8b3580235b"
 
 [[r2_buckets]]
 binding = "R2"
-bucket_name = "twikoo"
+bucket_name = "cloudflare"
 
 [vars]
-R2_PUBLIC_URL = "https://twikoo.r2.mingy.org"
+R2_PUBLIC_URL = "https://cloudflare.huxiangyu.com"
 
 [dev]
 port = 5000
