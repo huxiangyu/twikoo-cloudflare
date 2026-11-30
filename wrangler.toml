@@ -7,7 +7,7 @@ compatibility_date = "2024-09-23"
 [[d1_databases]]
 binding = "DB" # available in your Worker on env.DB
 database_name = "twikoo"
-database_id = "b35e0bd5-6d17-42eb-a597-ff4869a74461"
+database_id = "32df56cc-129c-4a2a-89a1-dc8b3580235b"
 
 [[r2_buckets]]
 binding = "R2"
